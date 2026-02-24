@@ -1,0 +1,5 @@
+b_s = int(input("Enter the base salary:- "))
+n_s = b_s+(b_s*5/100)+(b_s*7/100)+(b_s*10/100)+(b_s*3/100)
+g_s = b_s+(b_s*5/100)+(b_s*7/100)+(b_s*10/100)-(b_s*3/100)
+print("The net slary is:- ",n_s)
+print("The gross salry is:- ",g_s)
